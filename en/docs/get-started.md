@@ -5,7 +5,7 @@ tags:
   - getting-started
   - api-management
   - ai-gateway
-author: WSO2 API Platform Documentation Team
+author: Choreo API Management Documentation Team
 last_updated: 2026-06-11
 content_type: "quickstart"
 ---
@@ -24,8 +24,8 @@ You want API Manager: a web console to design, publish, secure, and govern APIs,
 
 | Guide | What you will do |
 | :--- | :--- |
-| [Install API Manager](https://apim.docs.wso2.com/en/latest/install-and-setup/install-and-setup-overview/) | Download and set up API Manager on Docker or Kubernetes. |
-| [Publish your first API proxy](https://apim.docs.wso2.com/en/latest/get-started/api-manager-quick-start-guide/) | Create and deploy an API through the Publisher UI. |
+| [Install API Manager](https://apim.docs.choreolabs.com/en/latest/install-and-setup/install-and-setup-overview/) | Download and set up API Manager on Docker or Kubernetes. |
+| [Publish your first API proxy](https://apim.docs.choreolabs.com/en/latest/get-started/api-manager-quick-start-guide/) | Create and deploy an API through the Publisher UI. |
 
 ### I want to run a standalone gateway (no UI, YAML and CLI only)
 You want a lightweight gateway that you can download and run immediately. No control plane or web console is required. You configure everything through YAML files and the CLI.
